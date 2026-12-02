@@ -1,0 +1,25 @@
+{
+  "name": "devflow-ai",
+  "private": true,
+  "version": "0.1.0",
+  "description": "AI-powered SDLC automation platform for startup engineering teams",
+  "packageManager": "pnpm@9.12.1",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @devflow/api --filter @devflow/web dev",
+    "dev:api": "pnpm --filter @devflow/api dev",
+    "dev:web": "pnpm --filter @devflow/web dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "db:up": "docker compose up -d postgres",
+    "db:down": "docker compose down",
+    "db:generate": "pnpm --filter @devflow/db generate",
+    "db:migrate": "pnpm --filter @devflow/db migrate",
+    "db:push": "pnpm --filter @devflow/db push",
+    "db:seed": "pnpm --filter @devflow/db seed",
+    "db:studio": "pnpm --filter @devflow/db studio"
+  }
+}
