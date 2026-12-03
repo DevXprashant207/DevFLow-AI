@@ -323,9 +323,10 @@ export async function getRequirementsWorkspace(projectId: string) {
   const source = documents.find(
     (document) => document.kind === "PRD_SOURCE" && document.content,
   );
-  const insights = source?.content
-    ? insightsFromResult(resultFromRequirements(source.content, requirements))
-    : null;
+  const insights =
+    source?.content && requirements.length > 0
+      ? insightsFromResult(resultFromRequirements(source.content, requirements))
+      : null;
 
   return {
     documents: documents.map((document) => serializeDocument(document)),

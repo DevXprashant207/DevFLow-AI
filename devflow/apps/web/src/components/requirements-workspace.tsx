@@ -1192,7 +1192,7 @@ export function RequirementsWorkspace({
               </>
             ) : (
               <p className="mt-2 text-[12px] leading-5 text-ink/45">
-                Upload a PRD to run the automated coverage and ambiguity
+                Extract the PRD to run the automated coverage and ambiguity
                 pre-review. It never replaces human sign-off.
               </p>
             )}
